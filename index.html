@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>O.B. Montessori Center</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+}
+
+/* NAVIGATION BAR */
+
+.navbar{
+    background-color:#003366;
+    padding:10px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.nav-left{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.logo{
+    width:50px;
+    height:50px;
+    object-fit:contain;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.nav-links a:hover{
+    color:gold;
+}
+
+/* SEARCH BAR */
+
+.search-bar{
+    display:flex;
+    gap:5px;
+}
+
+.search-bar input{
+    padding:8px;
+    border:none;
+    border-radius:5px;
+}
+
+.search-bar button{
+    padding:8px 12px;
+    border:none;
+    border-radius:5px;
+    background-color:gold;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* HERO SECTION */
+
+.hero{
+    background-color:#f4f4f4;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+h1,h2{
+    color:#003366;
+    margin-bottom:15px;
+}
+
+section{
+    padding:50px 20px;
+}
+
+/* PROGRAM CARDS */
+
+.card-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.card{
+    width:250px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+    padding-bottom:15px;
+    background:white;
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card h3{
+    color:#003366;
+    margin:15px 0;
+}
+
+.card p{
+    padding:0 15px;
+    margin-bottom:15px;
+}
+
+.card button{
+    background-color:#007BFF;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.card button:hover{
+    background-color:#0056b3;
+}
+
+/* FOOTER */
+
+footer{
+    background-color:#003366;
+    color:white;
+    text-align:center;
+    padding: 30px;
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="nav-left">
+
+        <img
+        src="https://files.orangeapps.ph/disk001/School_Files/1/school-67/school_profile/1724046702-723.png"
+        alt="OBMC Logo"
+        class="logo">
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#campuses">Campuses</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </div>
+
+    <form class="search-bar">
+        <input type="text" placeholder="Search...">
+        <button type="submit">Search</button>
+    </form>
+
+</nav>
+
+<!-- HOME -->
+
+<header id="home" class="hero">
+
+    <div class="container">
+
+        <h1>Home Page</h1>
+
+        <p>
+            Welcome to O.B. Montessori Center.
+            Learn more about our school,
+            explore other campuses,
+            and find information for students
+            and families.
+        </p>
+
+    </div>
+
+</header>
+
+<!-- ABOUT -->
+
+<section id="about" class="container">
+
+    
+    <h2><p style="text-align:center">About Us</p></h2>
+
+    <p style="text-align:center">
+        OBMC offers a unique educational approach that fosters
+        independence, creativity, and a love of learning in children.
+    </p>
+
+</section>
+
+<!-- ACADEMIC PROGRAMS -->
+
+<section id="programs" class="container">
+ <h2><p style="text-align:center">Our Programs</p></h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.kKhAxQS1lcuY0ygD5CooywHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3s"
+            alt="Primary School">
+
+            <h3>Primary School</h3>
+
+            <p>
+                Montessori-based learning experience for young children. Ages
+            </p>
+
+            <a href="https://obmontessori.edu.ph/" target="_blank">
+                <button>Learn More</button>
+            </a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/053bbc8c-f68a-4a6f-ac1e-73adfc595e01/O.B.+Montessori+Center+Grade+School+Primary"
+            alt="Elementary School">
+
+            <h3>Elementary School</h3>
+
+            <p>
+                Develop strong academic foundations and life skills.
+            </p>
+
+            <a href="https://obmontessori.edu.ph/" target="_blank">
+                <button>Learn More</button>
+            </a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/4069ea7e-83d6-4367-8825-71aa1ad6b88d/JUNIOR+HIGH+SCHOOL+PROGRAM+-+HERO+IMAGE+-+JAR_3329a.jpg"
+            alt="Junior High School">
+
+            <h3>Junior High School</h3>
+
+            <p>
+                Build leadership, creativity, and critical thinking.
+            </p>
+
+            <a href="https://obmontessori.edu.ph/" target="_blank">
+                <button>Learn More</button>
+            </a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/dd77fda9-d2bd-47aa-9576-830b020639f2/JAR_4005a+(1).jpg"
+            alt="Senior High School">
+
+            <h3>Senior High School</h3>
+
+            <p>
+                Prepare students for university and future careers.
+            </p>
+
+            <a href="https://obmontessori.edu.ph/" target="_blank">
+                <button>Learn More</button>
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CAMPUSES -->
+
+<section id="campuses" class="container">
+
+     <h2><p style="text-align:center">Our Campuses</p></h2>
+
+    <p style="text-align:center">
+        Angeles, Fairview, Greenhills,
+        Las Piñas City, Sta. Ana
+    </p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer id="contact">
+    <p>O.B. Montessori Center 2026</p>
+    
+</footer>
+
+</body>
+</html>
